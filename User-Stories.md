@@ -17,9 +17,9 @@
 * I make the necessary changes to my artwork, such as fixing errors or adding more details.
 * After saving my changes, the updated version of my art is now visible in the gallery for others to see.
 
-#     Deleting Art Submission:
-*As a art creator, I decide to remove one of my older artworks from the Art Gallery and Creator website.
-*I log in to my account and navigate to my profile where I can see all my submitted art pieces.
-*I select the artwork that I want to delete and click on the "Delete" button.
-*A confirmation prompt appears, asking me to confirm the deletion.
-*After confirming, the art submission is removed from the gallery, and it's no longer visible to other users.
+# Deleting Art Submission:
+* As a art creator, I decide to remove one of my older artworks from the Art Gallery and Creator website.
+* I log in to my account and navigate to my profile where I can see all my submitted art pieces.
+* I select the artwork that I want to delete and click on the "Delete" button.
+* A confirmation prompt appears, asking me to confirm the deletion.
+* After confirming, the art submission is removed from the gallery, and it's no longer visible to other users.
