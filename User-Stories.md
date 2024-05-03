@@ -2,7 +2,6 @@
 
 ##     Create
 ###         As an artist, I want to be able to create new pieces of art so that I can express my creativity.
-###         As a user, I want to upload images or sketches to create new art pieces on the platform.
 ###         As a digital artist, I want to have a digital canvas with drawing tools to create artwork directly on the platform.
 
 ##     Read
@@ -12,7 +11,7 @@
 
 ##     Update
 ###         As an artist, I want to edit the details or make modifications to my existing artworks.
-###         As a user, I want to be able to add descriptions, titles, or tags to my artworks for better organization and searchability.
+###         As a user, I want to be able to add descriptions, titles, or tags to my artworks for better organization and search-ability.
 ###         As a collaborator, I want to have the ability to collaborate with other artists on shared artworks and update them collaboratively.
 
 ##     Delete
