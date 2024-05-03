@@ -1,25 +1,43 @@
-# Creating and Submitting Art:
-* As a art enthusiast, I want to showcase my latest creation on the Art Gallery and Creator website.
-* I navigate to the "Create" section of the website and use the art editor to design my artwork.
-* After completing my art masterpiece, I click on the "Submit" button to upload it to the gallery.
-* I provide a title, description, and tags for my artwork to help others discover and appreciate it.
-* Once submitted, my pixel art piece is now visible in the gallery for others to admire and interact with.
+# Feature: Making Art
 
-# Browsing and Exploring Art:
-* As someone interested in art, I visit the Art Gallery and Creator website to discover new creations.
-* I navigate to the gallery section where I can browse through various art submissions.
-* I click on a art thumbnail to view the full artwork and read the description provided by the creator.
+##     Create
+###         As an artist, I want to be able to create new pieces of art so that I can express my creativity.
+###         As a user, I want to upload images or sketches to create new art pieces on the platform.
+###         As a digital artist, I want to have a digital canvas with drawing tools to create artwork directly on the platform.
 
-# Updating Art Submission:
-* As a art creator, I realize there's a mistake in one of my submitted artworks on the Art Gallery and Creator website.
-* I log in to my account and navigate to my profile where I can see all my submitted art pieces.
-* I select the artwork that needs updating and click on the "Edit" button.
-* I make the necessary changes to my artwork, such as fixing errors or adding more details.
-* After saving my changes, the updated version of my art is now visible in the gallery for others to see.
+##     Read
+###         As a user, I want to view my existing artwork to admire and share them with others.
+###         As a visitor, I want to browse through the collection of art pieces created by different artists on the platform.
+###         As a curator, I want to review artworks submitted by artists for exhibitions or galleries.
 
-# Deleting Art Submission:
-* As a art creator, I decide to remove one of my older artworks from the Art Gallery and Creator website.
-* I log in to my account and navigate to my profile where I can see all my submitted art pieces.
-* I select the artwork that I want to delete and click on the "Delete" button.
-* A confirmation prompt appears, asking me to confirm the deletion.
-* After confirming, the art submission is removed from the gallery, and it's no longer visible to other users.
+##     Update
+###         As an artist, I want to edit the details or make modifications to my existing artworks.
+###         As a user, I want to be able to add descriptions, titles, or tags to my artworks for better organization and searchability.
+###         As a collaborator, I want to have the ability to collaborate with other artists on shared artworks and update them collaboratively.
+
+##     Delete
+###         As an artist, I want to delete my artwork if I'm not satisfied with it or if I want to remove it from public view.
+###         As a curator, I want to remove artworks that don't fit the theme or quality standards of a particular gallery or exhibition.
+###         As an administrator, I want to have the capability to permanently delete inappropriate or infringing artworks from the platform.
+
+# Feature: Organizing Art into Galleries
+
+##     Create
+###         As a curator, I want to create new galleries to showcase specific themes, styles, or artists' collections.
+###         As an organizer, I want to categorize artworks into galleries based on genres, mediums, or other criteria.
+###         As a user, I want to create personal galleries to organize my favorite artworks for easy access and sharing.
+
+##     Read
+###         As a visitor, I want to browse through different galleries to explore curated collections of artworks.
+###         As a curator, I want to view the artworks included in each gallery to ensure they align with the gallery's theme or purpose.
+###         As an artist, I want to see my artworks displayed in relevant galleries to reach a wider audience.
+
+##     Update
+###         As a curator, I want to be able to add or remove artworks from galleries to keep the collection up-to-date.
+###         As a user, I want to rearrange the order of artworks within a gallery to showcase them in a preferred sequence.
+###         As an organizer, I want to update gallery descriptions or details to provide context for visitors.
+
+##     Delete
+###         As a curator, I want to delete galleries that are no longer relevant or needed.
+###         As an administrator, I want to have the capability to remove inappropriate or infringing galleries from the platform.
+###         As a user, I want to delete personal galleries that I've created if I no longer need them.
